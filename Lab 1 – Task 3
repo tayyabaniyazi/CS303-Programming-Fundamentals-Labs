@@ -1,0 +1,8 @@
+Lab 1 - Task 3
+Compiler Errors and Their Causes
+1. Missing Semicolon:
+A semicolon (;) is missing at the end of a statement.
+2. Undeclared Variable:
+A variable is used without declaring it first.
+3. Missing Closing Brace:
+A closing curly brace (}) is missing from the code.
