@@ -1,23 +1,34 @@
 
 #include <iostream>
 #include "student.h"
+#include "meal.h"
+#include "guest.h"
+#include "billing.h"
+#include "rebate.h"
+#include "report.h"
+
 using namespace std;
 
 int main() {
     int choice;
 
     do {
-        cout << "\n===== HOSTEL MESS MANAGEMENT =====\n";
-        cout << "1. Student Registration\n";
+        cout << "\n================================\n";
+        cout << "  HOSTEL MESS MANAGEMENT SYSTEM\n";
+        cout << "================================\n";
+
+        cout << "1. Register Student\n";
         cout << "2. Display Students\n";
         cout << "3. Record Student Meal\n";
-        cout << "4. Record Guest Meal\n";
-        cout << "5. Calculate Monthly Bill\n";
-        cout << "6. Apply Leave Rebate\n";
-        cout << "7. Generate Mess Report\n";
-        cout << "8. Exit\n";
+        cout << "4. Display Meal Records\n";
+        cout << "5. Record Guest Meal\n";
+        cout << "6. Display Guest Meals\n";
+        cout << "7. Calculate Monthly Bill\n";
+        cout << "8. Apply Leave Rebate\n";
+        cout << "9. Generate Mess Report\n";
+        cout << "10. Exit\n";
 
-        cout << "Enter choice: ";
+        cout << "\nEnter your choice: ";
         cin >> choice;
 
         switch (choice) {
@@ -30,34 +41,42 @@ int main() {
                 break;
 
             case 3:
-                cout << "Meal module coming next.\n";
+                recordMeal();
                 break;
 
             case 4:
-                cout << "Guest meal module coming next.\n";
+                displayMeals();
                 break;
 
             case 5:
-                cout << "Billing module coming next.\n";
+                recordGuestMeal();
                 break;
 
             case 6:
-                cout << "Rebate module coming next.\n";
+                displayGuestMeals();
                 break;
 
             case 7:
-                cout << "Report module coming next.\n";
+                calculateMonthlyBill();
                 break;
 
             case 8:
-                cout << "Program closed.\n";
+                applyLeaveRebate();
+                break;
+
+            case 9:
+                generateMessReport();
+                break;
+
+            case 10:
+                cout << "Thank you! Program closed.\n";
                 break;
 
             default:
-                cout << "Invalid choice!\n";
+                cout << "Invalid choice! Try again.\n";
         }
 
-    } while (choice != 8);
+    } while (choice != 10);
 
     return 0;
 }
